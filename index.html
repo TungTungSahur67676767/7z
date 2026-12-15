@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="robots" content="noindex">
+    <title>Задание 7 — Галерея изображений</title>
+
+    <link
+        rel="stylesheet"
+        href="https://stackpath.bootstrapcdn.com/bootstrap/4.3.1/css/bootstrap.min.css"
+    >
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick-theme.css">
+    <link rel="stylesheet" href="style.css">
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/slick-carousel@1.8.1/slick/slick.min.js"></script>
+    <script src="gallery.js" defer></script>
+</head>
+
+<body>
+    <header class="site-header">
+        <div class="container-fluid px-3 px-md-4 py-3">
+            <div class="row align-items-center">
+                <div class="col-12 col-md-auto order-2 order-md-1 text-center text-md-left mb-3 mb-md-0">
+                    <a href="https://kubsu.ru/" aria-label="Перейти на сайт КубГУ">
+                        <img
+                            id="logo"
+                            class="site-logo img-fluid rounded"
+                            src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTlzfjghDH0KZ26v1ESuxL5TmeENyCLX6-Bijc9av9Nzw&s=10"
+                            alt="Логотип сайта"
+                        >
+                    </a>
+                </div>
+
+                <div class="col-12 col-md order-1 order-md-2 text-center text-md-left mb-3 mb-md-0">
+                    <p class="site-title mb-0">Галерея изображений</p>
+                </div>
+
+                <nav class="col-12 col-md-auto order-3" aria-label="Основная навигация">
+                    <ul class="nav flex-column flex-md-row justify-content-center justify-content-md-end">
+                        <li class="nav-item">
+                            <a class="nav-link text-white px-2" href="index.html" aria-current="page">Главная</a>
+                        </li>
+                    </ul>
+                </nav>
+            </div>
+        </div>
+    </header>
+
+    <main class="container py-3 py-md-4">
+        <h1 id="about" class="h2 mb-4">ЗАДАНИЕ 7 — Галерея изображений со слайдером</h1>
+
+        <div class="row">
+            <section class="col-12 mb-4">
+                <div class="border rounded bg-white p-4">
+                    <h2 class="h4 mb-4">Слайдер галереи</h2>
+
+                    <div class="gallery-slider">
+                    <div class="gallery-item">
+                        <img src="./landscape-1.svg" alt="Пейзаж 1">
+                    </div>
+
+                    <div class="gallery-item">
+                        <img src="./landscape-2.svg" alt="Пейзаж 2">
+                    </div>
+
+                    <div class="gallery-item">
+                        <img src="./landscape-3.svg" alt="Пейзаж 3">
+                    </div>
+
+                    <div class="gallery-item">
+                        <img src="./landscape-4.svg" alt="Пейзаж 4">
+                    </div>
+
+                    <div class="gallery-item">
+                        <img src="./landscape-5.svg" alt="Пейзаж 5">
+                    </div>
+
+                    <div class="gallery-item">
+                        <img src="./landscape-6.svg" alt="Пейзаж 6">
+                    </div>
+
+                    <div class="gallery-item">
+                        <img src="./landscape-7.svg" alt="Пейзаж 7">
+                    </div>
+
+                    <div class="gallery-item">
+                        <img src="./landscape-8.svg" alt="Пейзаж 8">
+                    </div>
+                </div>
+
+                    <div class="gallery-counter mt-3 text-center">
+                        <span id="current-slide">1</span> / <span id="total-slides">8</span>
+                    </div>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <footer class="site-footer text-white text-center py-3 mt-auto">
+        <div class="container-fluid px-3">
+            <p class="mb-0">(c) ПИ22 — Задание 7</p>
+        </div>
+    </footer>
+</body>
+
+</html>
